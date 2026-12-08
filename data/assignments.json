@@ -431,6 +431,14 @@
       "lateDueDate": null,
       "link": "https://www.gradescope.com/courses/1373499/assignments/9159514/submissions/454082720",
       "submitted": true
+    },
+    {
+      "title": "End of Course Wrap Up Questions",
+      "course": "CSC-208-01",
+      "dueDate": "20261208T170000Z",
+      "lateDueDate": null,
+      "link": "https://www.gradescope.com/courses/1373499/assignments/9173364/submissions/454715950",
+      "submitted": true
     }
   ],
   "CSC207_Afternoon": [
@@ -687,10 +695,10 @@
     {
       "title": "CC8 revisions",
       "course": "MAT-131-02.2026/FA",
-      "dueDate": "20261205T115900Z",
+      "dueDate": "20261211T115900Z",
       "lateDueDate": null,
-      "link": "https://www.gradescope.com/courses/1383170",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1383170/assignments/9118891/submissions/454863324",
+      "submitted": true
     },
     {
       "title": "Exam 3 Revisions",
@@ -705,8 +713,8 @@
       "course": "MAT-131-02.2026/FA",
       "dueDate": "20261209T115900Z",
       "lateDueDate": null,
-      "link": "https://www.gradescope.com/courses/1383170",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1383170/assignments/9170811/submissions/454863492",
+      "submitted": true
     },
     {
       "title": "CC10 revisions",
