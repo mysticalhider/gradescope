@@ -691,6 +691,30 @@
       "lateDueDate": null,
       "link": "https://www.gradescope.com/courses/1383170",
       "submitted": false
+    },
+    {
+      "title": "Exam 3 Revisions",
+      "course": "MAT-131-02.2026/FA",
+      "dueDate": "20261210T235900Z",
+      "lateDueDate": "20261211T115900Z",
+      "link": "https://www.gradescope.com/courses/1383170",
+      "submitted": false
+    },
+    {
+      "title": "CC9 revisions",
+      "course": "MAT-131-02.2026/FA",
+      "dueDate": "20261209T115900Z",
+      "lateDueDate": null,
+      "link": "https://www.gradescope.com/courses/1383170",
+      "submitted": false
+    },
+    {
+      "title": "CC10 revisions",
+      "course": "MAT-131-02.2026/FA",
+      "dueDate": "20261216T115900Z",
+      "lateDueDate": null,
+      "link": "https://www.gradescope.com/courses/1383170",
+      "submitted": false
     }
   ]
 }
